@@ -90,10 +90,10 @@ La API quedará disponible en `http://localhost:8080`.
 **Ejemplo de body para `POST /products` y `PUT /products/{id}`:**
 ```json
 {
-  "title": "Auriculares",
-  "description": "Auriculares inalámbricos",
+  "title": "Cafetera",
+  "description": "Cafetera de Mesa",
   "price": 12500.0,
-  "thumbnail": "https://placehold.co/300x300?text=Auriculares",
+  "thumbnail": "https://placehold.co/300x300?text=Cafetera",
   "stock": 15
 }
 ```
